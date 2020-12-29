@@ -28,6 +28,8 @@ The current APY for a user with a deposit.
 periodSec = minimum of pool's bonus period and the time remaining in the program
           = min(2592000, 604800) # 30 day bonus, 1 week remaining
 
+N = (365*24*3600)/periodSec
+
 inflowVal = user deposits in USD
 
 userStakingShares = totalStakedFor(user) * totalStakingShares / totalStaked
@@ -40,6 +42,5 @@ userDripAfterT = user's share of rewards in the next periodSec
 
 outflowVal = userDripAfterT * AMPL price
 
-N = (365*24*3600)/periodSec
 APY = (1 + outflowVal/inflowVal) ** N - 1
 ```
