@@ -33,9 +33,8 @@ N = (365*24*3600)/periodSec
 inflowVal = user deposits in USD
 
 userStakingShares = totalStakedFor(user) * totalStakingShares / totalStaked
-additionalStakingShares = additionalUserDeposits * totalStakingShares / totalStaked;
-userTokenSecondsAfterT = userStakingShareSeconds + (userStakingShares + additionalStakingShares) * periodSec
-totalTokenSecondsAfterT = totalStakingShareSeconds + (totalStakingShares + additionalStakingShares) * periodSec
+userTokenSecondsAfterT = userStakingShareSeconds + userStakingShares * periodSec
+totalTokenSecondsAfterT = totalStakingShareSeconds + totalStakingShares * periodSec
 userShareAfterT = userTokenSecondsAfterT / totalTokenSecondsAfterT
 userDripAfterT = user's share of rewards in the next periodSec
                = (total AMPL unlocked in the next periodSec) * userShareAfterT
