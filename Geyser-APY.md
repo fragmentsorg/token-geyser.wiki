@@ -53,7 +53,7 @@ N = (365*24*3600)/periodSec
 inflowVal = geyser.totalStakedFor(user) * LP_token_price
 
 userStakingShares = (geyser.totalStakedFor(user) * geyser.totalStakingShares) / geyser.totalStaked
-userTokenSecondsAfterT = geyser.userStakingShareSeconds + (geyser.userStakingShares * periodSec)
+userTokenSecondsAfterT = geyser.userStakingShareSeconds + (userStakingShares * periodSec)
 totalTokenSecondsAfterT = geyser.totalStakingShareSeconds + (geyser.totalStakingShares * periodSec)
 userShareAfterT = userTokenSecondsAfterT / totalTokenSecondsAfterT
 userDripAfterT = calculateAMPLUnlockedInNext(periodSec) * userShareAfterT
