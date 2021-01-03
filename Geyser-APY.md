@@ -47,7 +47,7 @@ APY = (1 + outflowVal/inflowVal) ** N - 1
 The current APY for a user with a deposit.
 
 ```
-periodSec = geyser.bonusPeriodSec
+periodSec = min(geyser.bonusPeriodSec, programTimeRemaining)
 N = (365*24*3600)/periodSec
 
 inflowVal = geyser.totalStakedFor(user) * LP_token_price
