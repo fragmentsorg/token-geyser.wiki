@@ -47,9 +47,7 @@ APY = (1 + outflowVal/inflowVal) ** N - 1
 The current APY for a user with a deposit.
 
 ```
-periodSec = minimum of pool's bonus period and the time remaining in the program
-          = min(2592000, 604800) # 30 day bonus, 1 week remaining
-
+periodSec = geyser.bonusPeriodSec
 N = (365*24*3600)/periodSec
 
 inflowVal = geyser.totalStakedFor(user) * LP_token_price
