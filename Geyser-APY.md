@@ -14,7 +14,7 @@ function calculateAMPLUnlockedInNext(xSec){
     totalAMPLSharesUnlockedInXSec += calcTime/schedule.durationSec * (schedule.initialLockedShares)
   }
 
-  totalAMPLUnlockedInXSec = (totalAMPLSharesUnlockedInXSec / geyser.totalLockedShares) * totalLocked
+  totalAMPLUnlockedInXSec = (totalAMPLSharesUnlockedInXSec / geyser.totalLockedShares) * geyser.totalLocked
   return totalAMPLUnlockedInXSec
 }
 ```
