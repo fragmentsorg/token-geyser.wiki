@@ -22,7 +22,7 @@ function calculateAMPLUnlockedInNext(xSec){
 
 ### Pool Apy
 
-The APY for a new user entering the pool at the current point in time. 
+The APY estimate for the entire pool. 
 
 ```
 periodSec = geyser.bonusPeriodSec
